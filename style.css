@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("./home.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: "Roboto", sans-serif;
+}
+header {
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+}
+.nav {
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+}
+.nav ul {
+  display: flex;
+  gap: 40px;
+  font-size: 1.2rem;
+  list-style-type: none;
+  align-items: center;
+}
+.nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+.nav ul li a:hover {
+  color: black;
+}
+.primary-button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: large;
+  border-radius: 25px;
+  display: flex;
+  padding: 10px 25px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.primary-button:hover {
+  background-color: black;
+  color: white;
+}
+.secondary-button {
+  background-color: black;
+  color: white;
+  font-size: large;
+  border: none;
+  border-radius: 25px;
+  display: flex;
+  padding: 10px 25px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.secondary-button:hover {
+  background-color: white;
+  color: black;
+}
+main {
+  min-height: calc(100vh - 80px); /* Fill screen minus header height (approx) */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mainform {
+  padding: 30px;
+  width: 350px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.checkbox-area {
+  display: flex;
+}
+.checkbox-area .b {
+  flex-grow: 2;
+}
+
+.textfield input {
+  background: none;
+  border: none;
+  width: 100%;
+  padding: 6px;
+}
+.textfield {
+  display: flex;
+  width: 100%;
+  border-bottom: 2px solid;
+}
+form:nth-child(7) {
+  background-color: red;
+}
+form button {
+  margin: 10px 0px;
+}
